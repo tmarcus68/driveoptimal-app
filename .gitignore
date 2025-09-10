@@ -30,12 +30,22 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
 
 # typescript
 *.tsbuildinfo
 
 # app-example
 app-example
+
+# Supabase
+supabase/.temp
+supabase/.branches
+supabase/.fallback
+supabase/.cache
+
+# VS Code
+.vscode/
 
 # DOCS folder
 DOCS/
